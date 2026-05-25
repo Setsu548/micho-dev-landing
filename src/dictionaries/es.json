@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "techStack": "Tecnologías",
+    "whyUs": "Por qué yo",
+    "pricing": "Precios",
+    "contact": "Contacto",
+    "cta": "Hablemos"
+  },
+  "hero": {
+    "label": "Arquitectura Backend e Innovación",
+    "headline": "Construye Sistemas Backend Escalables Que Crecen Contigo",
+    "subtitle": "Arquitectura backend, microservicios y transformación digital—desarrollados en Go. Del concepto a producción.",
+    "cta": "Construyamos Algo Grande",
+    "ctaSecondary": "Ver Mi Trabajo",
+    "scrollHint": "Desliza para explorar"
+  },
+  "services": {
+    "sectionLabel": "Qué Hago",
+    "title": "Servicios Especializados",
+    "backend": {
+      "title": "Arquitectura Backend",
+      "items": [
+        "Microservicios en Go",
+        "Optimización de PostgreSQL",
+        "Infraestructura en AWS",
+        "Diseño de sistemas y patrones"
+      ]
+    },
+    "fullstack": {
+      "title": "Soluciones Full-Stack",
+      "items": [
+        "Desarrollo completo de plataformas",
+        "Integración Frontend + Backend",
+        "Sistemas en tiempo real",
+        "SaaS multi-tenant"
+      ]
+    },
+    "digital": {
+      "title": "Transformación Digital",
+      "items": [
+        "Liderazgo técnico",
+        "Calidad de código y buenas prácticas",
+        "Optimización de rendimiento",
+        "Mentoría de equipos"
+      ]
+    }
+  },
+  "projects": {
+    "sectionLabel": "Trabajo Reciente",
+    "title": "Proyectos Destacados",
+    "viewCase": "Ver Caso de Estudio",
+    "comingSoon": "Próximamente",
+    "krapus": "Plataforma SaaS multi-tenant construida con arquitectura de 8 microservicios. Maneja datos aislados por tenant, comunicación orientada a eventos y escalado horizontal.",
+    "taxitexi": "Plataforma de transporte en tiempo real con seguimiento de ubicación en vivo, procesamiento de pagos y precios dinámicos. Desplegado en AWS con infraestructura de auto-escalado.",
+    "third": "Próximo proyecto en desarrollo. Arquitectura backend compleja con alta disponibilidad y patrones de sistemas distribuidos."
+  },
+  "techStack": {
+    "sectionLabel": "Lenguajes y Herramientas",
+    "title": "Stack Tecnológico",
+    "categories": {
+      "backend": "Backend",
+      "database": "Base de Datos",
+      "cloud": "Cloud y DevOps",
+      "frontend": "Frontend"
+    }
+  },
+  "whyUs": {
+    "sectionLabel": "La Diferencia",
+    "title": "¿Por qué Micho Dev?",
+    "experienced": {
+      "title": "Con Experiencia",
+      "description": "Arquitecto backend senior con más de 5 años especializándome en microservicios y sistemas escalables."
+    },
+    "results": {
+      "title": "Orientado a Resultados",
+      "description": "Enfoque en rendimiento, seguridad y mantenibilidad a largo plazo—no solo código que funciona."
+    },
+    "leadership": {
+      "title": "Liderazgo Técnico",
+      "description": "No solo programo—mentorizo equipos y tomo decisiones arquitectónicas que importan."
+    },
+    "endToEnd": {
+      "title": "Integral",
+      "description": "De la planificación a producción. Propiedad y responsabilidad total de tu proyecto."
+    }
+  },
+  "pricing": {
+    "sectionLabel": "Cómo Trabajamos",
+    "title": "Servicios y Precios",
+    "recommended": "Más Popular",
+    "ctaConsultation": "Agendar una Llamada",
+    "ctaDevelopment": "Iniciar un Proyecto",
+    "ctaLeadership": "Contáctame",
+    "consultation": {
+      "title": "Consultoría",
+      "price": "Desde $80/hr",
+      "items": [
+        "Revisiones de arquitectura técnica",
+        "Sesiones de diseño de sistemas",
+        "Auditoría de código y recomendaciones",
+        "Planificación estratégica"
+      ]
+    },
+    "development": {
+      "title": "Desarrollo",
+      "price": "Desde $8,000",
+      "items": [
+        "Desarrollo completo del proyecto",
+        "Diseño de Backend + API",
+        "Aumento de equipo",
+        "Configuración de CI/CD",
+        "Documentación y entrega"
+      ]
+    },
+    "leadership": {
+      "title": "Liderazgo Técnico",
+      "price": "Precio personalizado",
+      "items": [
+        "CTO / Tech Lead Fraccional",
+        "Mentoría y coaching de equipos",
+        "Gobernanza de arquitectura",
+        "Soporte en contratación y entrevistas"
+      ]
+    }
+  },
+  "contact": {
+    "sectionLabel": "Ponte en Contacto",
+    "title": "Hablemos",
+    "subtitle": "¿Tienes un proyecto en mente? Hablemos sobre cómo podemos construir algo grande juntos.",
+    "cta": "Agendar una Consulta",
+    "form": {
+      "name": "Tu Nombre",
+      "namePlaceholder": "Mijael Balderrama",
+      "email": "Tu Correo",
+      "emailPlaceholder": "tu@empresa.io",
+      "message": "Cuéntame sobre tu proyecto",
+      "messagePlaceholder": "Cuéntame sobre tu proyecto...",
+      "submit": "Enviar Mensaje",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado! Te responderé pronto.",
+      "error": "Algo salió mal. Intenta escribirme directamente."
+    },
+    "or": "O contáctame directamente"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "tagline": "Construyendo sistemas escalables, un servicio a la vez."
+  }
+}

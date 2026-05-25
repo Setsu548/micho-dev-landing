@@ -1,0 +1,7 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Micho Dev logo" role="img">
+  <path d="M120 180L170 130H342L392 180L342 230H170L120 180Z" stroke="#378ADD" stroke-width="8" stroke-linejoin="round"/>
+  <text x="256" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="600" fill="#378ADD" letter-spacing="4">M•D</text>
+  <circle cx="138" cy="182" r="7" fill="#378ADD"/>
+  <circle cx="374" cy="226" r="7" fill="#378ADD"/>
+  <text x="256" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500" fill="#378ADD" letter-spacing="8">MICHO-DEV</text>
+</svg>

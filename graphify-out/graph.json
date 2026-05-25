@@ -1,0 +1,232 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "nextjs_guidance_hyperedge",
+        "label": "Next.js Breaking Changes Guidance (CLAUDE.md + AGENTS.md + docs)",
+        "nodes": [
+          "claude_md_guidance",
+          "agents_md_rules",
+          "nextjs_docs_reference"
+        ],
+        "relation": "implement",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "CLAUDE.md"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "CLAUDE.md - Project Guidance File",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "1",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Mijael Balderrama",
+      "contributor": null,
+      "id": "claude_md_guidance",
+      "community": 0,
+      "norm_label": "claude.md - project guidance file"
+    },
+    {
+      "label": "AGENTS.md - Agent Rules File",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "agents_md_rules",
+      "community": 1,
+      "norm_label": "agents.md - agent rules file"
+    },
+    {
+      "label": "Next.js Breaking Changes Warning",
+      "file_type": "rationale",
+      "source_file": "CLAUDE.md",
+      "source_location": "9-11",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "nextjs_version_warning",
+      "community": 1,
+      "norm_label": "next.js breaking changes warning"
+    },
+    {
+      "label": "Next.js Docs in node_modules",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "11",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "nextjs_docs_reference",
+      "community": 1,
+      "norm_label": "next.js docs in node_modules"
+    },
+    {
+      "label": "Graphify Knowledge Graph (graphify-out/)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "30-39",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "graphify_knowledge_graph",
+      "community": 0,
+      "norm_label": "graphify knowledge graph (graphify-out/)"
+    },
+    {
+      "label": "Micho Dev Landing Page (Next.js Project)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "7",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Mijael Balderrama",
+      "contributor": null,
+      "id": "micho_dev_landing_project",
+      "community": 0,
+      "norm_label": "micho dev landing page (next.js project)"
+    },
+    {
+      "label": "personal-documents Git Repository",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "26-28",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "personal_documents_repo",
+      "community": 0,
+      "norm_label": "personal-documents git repository"
+    }
+  ],
+  "links": [
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "7",
+      "weight": 1.0,
+      "source": "claude_md_guidance",
+      "target": "micho_dev_landing_project"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "9-11",
+      "weight": 1.0,
+      "source": "claude_md_guidance",
+      "target": "nextjs_version_warning"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "11",
+      "weight": 1.0,
+      "source": "claude_md_guidance",
+      "target": "nextjs_docs_reference"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "30-39",
+      "weight": 1.0,
+      "source": "claude_md_guidance",
+      "target": "graphify_knowledge_graph"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "26-28",
+      "weight": 1.0,
+      "source": "claude_md_guidance",
+      "target": "personal_documents_repo"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "AGENTS.md",
+      "source_location": "1",
+      "weight": 0.8,
+      "source": "agents_md_rules",
+      "target": "claude_md_guidance"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "3-4",
+      "weight": 1.0,
+      "source": "agents_md_rules",
+      "target": "nextjs_version_warning"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "4",
+      "weight": 1.0,
+      "source": "agents_md_rules",
+      "target": "nextjs_docs_reference"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "11",
+      "weight": 1.0,
+      "source": "nextjs_version_warning",
+      "target": "nextjs_docs_reference"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "26-28",
+      "weight": 1.0,
+      "source": "micho_dev_landing_project",
+      "target": "personal_documents_repo"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "nextjs_guidance_hyperedge",
+      "label": "Next.js Breaking Changes Guidance (CLAUDE.md + AGENTS.md + docs)",
+      "nodes": [
+        "claude_md_guidance",
+        "agents_md_rules",
+        "nextjs_docs_reference"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md"
+    }
+  ],
+  "built_at_commit": "347fbba710a25cf06da5e979b2d199feae4da4ef"
+}

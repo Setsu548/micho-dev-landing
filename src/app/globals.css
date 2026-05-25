@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  /* Surfaces */
+  --color-surface: #131313;
+  --color-surface-dim: #0e0e0e;
+  --color-surface-low: #1b1b1b;
+  --color-surface-mid: #1f1f1f;
+  --color-surface-high: #2a2a2a;
+  --color-surface-highest: #353535;
+  --color-surface-bright: #393939;
+
+  /* Text */
+  --color-on-surface: #e2e2e2;
+  --color-on-surface-muted: #bfc8c7;
+
+  /* Primary (Deep Teal) */
+  --color-primary: #95d1ce;
+  --color-primary-dark: #004b49;
+  --color-primary-container: #004b49;
+  --color-on-primary: #003735;
+
+  /* Accent (Gold) — CTAs & highlights */
+  --color-accent: #e9c349;
+  --color-accent-dark: #3c2f00;
+
+  /* Borders */
+  --color-outline: #899391;
+  --color-outline-subtle: #3f4948;
+
+  /* Typography */
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #131313;
+}
+
+body {
+  background-color: #131313;
+  color: #e2e2e2;
+  font-family: var(--font-hanken), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

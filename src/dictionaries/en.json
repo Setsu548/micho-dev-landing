@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "techStack": "Tech Stack",
+    "whyUs": "Why Us",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "cta": "Let's Talk"
+  },
+  "hero": {
+    "label": "Backend Architecture & Innovation",
+    "headline": "Build Scalable Backend Systems That Grow With You",
+    "subtitle": "Backend architecture, microservices, and digital transformation—crafted in Go. From concept to production.",
+    "cta": "Let's Build Something Great",
+    "ctaSecondary": "View My Work",
+    "scrollHint": "Scroll to explore"
+  },
+  "services": {
+    "sectionLabel": "What I Do",
+    "title": "Specialized Services",
+    "backend": {
+      "title": "Backend Architecture",
+      "items": [
+        "Go microservices",
+        "PostgreSQL optimization",
+        "AWS infrastructure",
+        "System design & patterns"
+      ]
+    },
+    "fullstack": {
+      "title": "Full-Stack Solutions",
+      "items": [
+        "Complete platform development",
+        "Frontend + Backend integration",
+        "Real-time systems",
+        "Multi-tenant SaaS"
+      ]
+    },
+    "digital": {
+      "title": "Digital Transformation",
+      "items": [
+        "Technical leadership",
+        "Code quality & best practices",
+        "Performance optimization",
+        "Team mentoring"
+      ]
+    }
+  },
+  "projects": {
+    "sectionLabel": "Recent Work",
+    "title": "Featured Projects",
+    "viewCase": "View Case Study",
+    "comingSoon": "Coming Soon",
+    "krapus": "Multi-tenant SaaS platform built with 8 microservices architecture. Handles isolated data per tenant, event-driven communication, and horizontal scaling.",
+    "taxitexi": "Real-time ride-hailing platform with live location tracking, payment processing, and dynamic pricing. Deployed on AWS with auto-scaling infrastructure.",
+    "third": "Next project under development. Complex backend architecture with high availability and distributed systems patterns."
+  },
+  "techStack": {
+    "sectionLabel": "Languages & Tools",
+    "title": "Tech Stack",
+    "categories": {
+      "backend": "Backend",
+      "database": "Database",
+      "cloud": "Cloud & DevOps",
+      "frontend": "Frontend"
+    }
+  },
+  "whyUs": {
+    "sectionLabel": "The Difference",
+    "title": "Why Choose Micho Dev?",
+    "experienced": {
+      "title": "Experienced",
+      "description": "Senior backend architect with 5+ years specializing in microservices and scalable systems."
+    },
+    "results": {
+      "title": "Results-Driven",
+      "description": "Focus on performance, security, and long-term maintainability—not just working code."
+    },
+    "leadership": {
+      "title": "Technical Leadership",
+      "description": "Not just coding—mentoring teams and making architectural decisions that matter."
+    },
+    "endToEnd": {
+      "title": "End-to-End",
+      "description": "From planning to production. Full ownership and accountability for your project."
+    }
+  },
+  "pricing": {
+    "sectionLabel": "How We Work",
+    "title": "Services & Pricing",
+    "recommended": "Most Popular",
+    "ctaConsultation": "Schedule a Call",
+    "ctaDevelopment": "Start a Project",
+    "ctaLeadership": "Contact Me",
+    "consultation": {
+      "title": "Consultation",
+      "price": "From $80/hr",
+      "items": [
+        "Technical architecture reviews",
+        "System design sessions",
+        "Code audit & recommendations",
+        "Strategy planning"
+      ]
+    },
+    "development": {
+      "title": "Development",
+      "price": "From $8,000",
+      "items": [
+        "Full project development",
+        "Backend + API design",
+        "Team augmentation",
+        "CI/CD pipeline setup",
+        "Documentation & handoff"
+      ]
+    },
+    "leadership": {
+      "title": "Tech Leadership",
+      "price": "Custom pricing",
+      "items": [
+        "Fractional CTO / Tech Lead",
+        "Team mentoring & coaching",
+        "Architecture governance",
+        "Hiring & interview support"
+      ]
+    }
+  },
+  "contact": {
+    "sectionLabel": "Get In Touch",
+    "title": "Let's Talk",
+    "subtitle": "Have a project in mind? Let's discuss how we can build something great together.",
+    "cta": "Schedule a Consultation",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "Mijael Balderrama",
+      "email": "Your Email",
+      "emailPlaceholder": "you@company.io",
+      "message": "Tell me about your project",
+      "messagePlaceholder": "Tell me about your project...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent! I'll get back to you soon.",
+      "error": "Something went wrong. Try emailing me directly."
+    },
+    "or": "Or reach me directly"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Building scalable systems, one service at a time."
+  }
+}
