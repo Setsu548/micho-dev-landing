@@ -62,8 +62,8 @@ export default function Header({ t, lang }: HeaderProps) {
           : 'bg-transparent'
       }`}
     >
-      {/* Audio player anchored to header's far-left edge */}
-      <div className="absolute left-3 md:left-5 top-1/2 -translate-y-1/2 z-10">
+      {/* Audio player anchored to the top bar — h-20 keeps it out of the mobile menu */}
+      <div className="absolute left-3 md:left-5 top-0 h-20 flex items-center z-10">
         <AudioPlayer />
       </div>
 

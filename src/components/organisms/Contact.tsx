@@ -81,7 +81,7 @@ export default function Contact({ t }: { t: ContactDict }) {
                   href={href}
                   target={href.startsWith('mailto') ? undefined : '_blank'}
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-sm text-on-surface-muted hover:text-accent transition-colors duration-200 group"
+                  className="flex items-center gap-3 text-lg font-semibold text-on-surface-muted hover:text-accent transition-colors duration-200 group"
                   whileHover={{ x: 4 }}
                   transition={{ type: 'spring', stiffness: 350, damping: 20 }}
                 >

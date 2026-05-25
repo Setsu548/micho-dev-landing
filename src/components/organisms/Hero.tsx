@@ -98,7 +98,7 @@ export default function Hero({ t }: { t: HeroDict }) {
             }
             style={{ willChange: 'filter' }}
           >
-            <Logo size={330} variant="light" color={logoHovered ? GOLD : undefined} />
+            <Logo size={330} variant="light" color={logoHovered ? GOLD : undefined} className="w-45 h-45 sm:w-65 sm:h-65 md:w-82.5 md:h-82.5" />
           </motion.div>
         </motion.div>
 
