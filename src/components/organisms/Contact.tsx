@@ -43,7 +43,7 @@ export default function Contact({ t }: { t: ContactDict }) {
   const directLinks = [
     { Icon: Mail, label: socialLinks.email, href: `mailto:${socialLinks.email}` },
     { Icon: WhatsAppIcon, label: '+591 6573 0961', href: socialLinks.whatsapp },
-    { Icon: LinkedinIcon, label: 'linkedin.com/in/micho-dev', href: socialLinks.linkedin },
+    { Icon: LinkedinIcon, label: 'linkedin.com/in/mijael-balderrama', href: socialLinks.linkedin },
     { Icon: GithubIcon, label: 'github.com/Setsu548', href: socialLinks.github },
   ]
 
@@ -76,18 +76,24 @@ export default function Contact({ t }: { t: ContactDict }) {
 
             <div className="flex flex-col gap-4">
               {directLinks.map(({ Icon, label, href }) => (
-                <a
+                <motion.a
                   key={href}
                   href={href}
                   target={href.startsWith('mailto') ? undefined : '_blank'}
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-sm text-on-surface-muted hover:text-primary transition-colors duration-200"
+                  className="flex items-center gap-3 text-sm text-on-surface-muted hover:text-accent transition-colors duration-200 group"
+                  whileHover={{ x: 4 }}
+                  transition={{ type: 'spring', stiffness: 350, damping: 20 }}
                 >
-                  <span className="shrink-0 w-8 h-8 flex items-center justify-center rounded bg-surface-low border border-outline-subtle text-primary">
+                  <motion.span
+                    className="shrink-0 w-8 h-8 flex items-center justify-center rounded bg-surface-low border border-outline-subtle text-primary group-hover:text-accent group-hover:border-accent transition-colors duration-200"
+                    whileHover={{ scale: 1.2 }}
+                    transition={{ type: 'spring', stiffness: 400, damping: 18 }}
+                  >
                     <Icon />
-                  </span>
+                  </motion.span>
                   {label}
-                </a>
+                </motion.a>
               ))}
             </div>
           </motion.div>

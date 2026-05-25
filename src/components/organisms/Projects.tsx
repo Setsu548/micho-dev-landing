@@ -9,16 +9,16 @@ interface ProjectsDict {
   title: string
   viewCase: string
   comingSoon: string
-  krapus: string
-  taxitexi: string
-  third: string
+  innovabox: string
+  texi: string
+  bairesDev: string
 }
 
 export default function Projects({ t }: { t: ProjectsDict }) {
   const descriptions: Record<string, string> = {
-    krapus: t.krapus,
-    taxitexi: t.taxitexi,
-    third: t.third,
+    innovabox: t.innovabox,
+    texi: t.texi,
+    bairesDev: t.bairesDev,
   }
 
   return (
@@ -51,7 +51,7 @@ export default function Projects({ t }: { t: ProjectsDict }) {
               viewCaseLabel={t.viewCase}
               comingSoonLabel={t.comingSoon}
               index={i}
-              isPlaceholder={project.id === 'third'}
+              isPlaceholder={false}
             />
           ))}
         </div>

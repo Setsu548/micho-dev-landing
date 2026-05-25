@@ -17,44 +17,57 @@ const PauseIcon = () => (
 )
 
 export default function AudioPlayer() {
-  const audioRef = useRef<HTMLAudioElement>(null)
+  const videoRef = useRef<HTMLVideoElement>(null)
   const [playing, setPlaying] = useState(false)
 
   useEffect(() => {
-    const audio = audioRef.current
-    if (!audio) return
-    audio.volume = 0.6
-    // Start muted so the browser allows autoplay, then unmute immediately
-    audio.muted = true
-    audio.play()
+    const video = videoRef.current
+    if (!video) return
+    video.volume = 0.6
+
+    // Browsers block programmatic unmuting after muted autoplay — setPlaying(true)
+    // before actual audio output misleads the user into thinking it's playing.
+    // Strategy: play muted immediately (always allowed), then unmute on first
+    // user interaction, which counts as a gesture and unblocks audio output.
+    const startAudio = () => {
+      video.muted = false
+      setPlaying(true)
+    }
+
+    video.muted = true
+    video.play()
       .then(() => {
-        audio.muted = false
-        setPlaying(true)
-      })
-      .catch(() => {
-        audio.muted = false
-        const startAudio = () => {
-          audio.play().then(() => setPlaying(true)).catch(() => {})
-        }
+        // Video is running muted. Unmute + show playing state on first interaction.
         document.addEventListener('click', startAudio, { once: true })
         document.addEventListener('scroll', startAudio, { once: true })
         document.addEventListener('touchstart', startAudio, { once: true })
       })
+      .catch(() => {
+        // Muted play also failed — try full play on interaction.
+        video.muted = false
+        const fallback = () => {
+          video.play().then(() => setPlaying(true)).catch(() => {})
+        }
+        document.addEventListener('click', fallback, { once: true })
+        document.addEventListener('scroll', fallback, { once: true })
+        document.addEventListener('touchstart', fallback, { once: true })
+      })
   }, [])
 
   const toggle = () => {
-    if (!audioRef.current) return
+    if (!videoRef.current) return
     if (playing) {
-      audioRef.current.pause()
+      videoRef.current.pause()
     } else {
-      audioRef.current.play()
+      videoRef.current.play()
     }
     setPlaying(!playing)
   }
 
   return (
     <div>
-      <audio ref={audioRef} src="/assets/SyncLab Music - Inspiration Music.mp3" loop />
+      {/* video element with audio-only src — muted video autoplay bypasses browser MEI policy */}
+      <video ref={videoRef} src="/assets/SyncLab Music - Inspiration Music.mp3" loop playsInline style={{ display: 'none' }} />
 
       <div className="relative flex items-center justify-center">
         {/* Pulse ring — only rendered when playing */}

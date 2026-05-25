@@ -11,7 +11,7 @@
   "hero": {
     "label": "Arquitectura Backend e Innovación",
     "headline": "Construye Sistemas Backend Escalables Que Crecen Contigo",
-    "subtitle": "Arquitectura backend, microservicios y transformación digital—desarrollados en Go. Del concepto a producción.",
+    "subtitle": "Más de 10 años construyendo pasarelas de pago, microservicios y sistemas distribuidos—desarrollados en Go. Del concepto a producción.",
     "cta": "Construyamos Algo Grande",
     "ctaSecondary": "Ver Mi Trabajo",
     "scrollHint": "Desliza para explorar"
@@ -22,28 +22,28 @@
     "backend": {
       "title": "Arquitectura Backend",
       "items": [
-        "Microservicios en Go",
-        "Optimización de PostgreSQL",
-        "Infraestructura en AWS",
-        "Diseño de sistemas y patrones"
+        "Microservicios y APIs en Go",
+        "Integración de pasarelas de pago",
+        "Optimización de PostgreSQL y bases de datos",
+        "Infraestructura en AWS / GCP"
       ]
     },
     "fullstack": {
       "title": "Soluciones Full-Stack",
       "items": [
         "Desarrollo completo de plataformas",
-        "Integración Frontend + Backend",
-        "Sistemas en tiempo real",
+        "Integración Angular + Go",
+        "Sistemas en tiempo real y WebSockets",
         "SaaS multi-tenant"
       ]
     },
     "digital": {
       "title": "Transformación Digital",
       "items": [
-        "Liderazgo técnico",
+        "Liderazgo técnico y mentoría",
         "Calidad de código y buenas prácticas",
         "Optimización de rendimiento",
-        "Mentoría de equipos"
+        "Pipelines CI/CD y DevOps"
       ]
     }
   },
@@ -52,9 +52,9 @@
     "title": "Proyectos Destacados",
     "viewCase": "Ver Caso de Estudio",
     "comingSoon": "Próximamente",
-    "krapus": "Plataforma SaaS multi-tenant construida con arquitectura de 8 microservicios. Maneja datos aislados por tenant, comunicación orientada a eventos y escalado horizontal.",
-    "taxitexi": "Plataforma de transporte en tiempo real con seguimiento de ubicación en vivo, procesamiento de pagos y precios dinámicos. Desplegado en AWS con infraestructura de auto-escalado.",
-    "third": "Próximo proyecto en desarrollo. Arquitectura backend compleja con alta disponibilidad y patrones de sistemas distribuidos."
+    "innovabox": "Plataforma de pasarela de pago que procesa transacciones financieras de alto volumen. Construida con Go, Gin, GORM y PostgreSQL en AWS. Enfocada en confiabilidad, seguridad y cumplimiento normativo.",
+    "texi": "Plataforma de ride-sharing con seguimiento de ubicación en tiempo real, emparejamiento conductor-pasajero y precios dinámicos. Construida con Go y Python en GCP con actualizaciones en vivo por WebSocket.",
+    "bairesDev": "Plataforma de microservicios de pagos a gran escala. Arquitectura distribuida en AWS ECS con observabilidad vía DataDog, despliegues sin tiempo de inactividad y pruebas end-to-end."
   },
   "techStack": {
     "sectionLabel": "Lenguajes y Herramientas",
@@ -71,7 +71,7 @@
     "title": "¿Por qué Micho Dev?",
     "experienced": {
       "title": "Con Experiencia",
-      "description": "Arquitecto backend senior con más de 5 años especializándome en microservicios y sistemas escalables."
+      "description": "Más de 10 años en desarrollo de software, 6 años especializándome en Go—desde pasarelas de pago hasta microservicios distribuidos a escala."
     },
     "results": {
       "title": "Orientado a Resultados",
@@ -95,7 +95,7 @@
     "ctaLeadership": "Contáctame",
     "consultation": {
       "title": "Consultoría",
-      "price": "Desde $80/hr",
+      "price": "Desde $15/hr",
       "items": [
         "Revisiones de arquitectura técnica",
         "Sesiones de diseño de sistemas",
@@ -105,7 +105,7 @@
     },
     "development": {
       "title": "Desarrollo",
-      "price": "Desde $8,000",
+      "price": "Desde $1,500",
       "items": [
         "Desarrollo completo del proyecto",
         "Diseño de Backend + API",

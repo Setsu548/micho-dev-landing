@@ -11,7 +11,7 @@
   "hero": {
     "label": "Backend Architecture & Innovation",
     "headline": "Build Scalable Backend Systems That Grow With You",
-    "subtitle": "Backend architecture, microservices, and digital transformation—crafted in Go. From concept to production.",
+    "subtitle": "10+ years building payment gateways, microservices, and distributed systems—crafted in Go. From concept to production.",
     "cta": "Let's Build Something Great",
     "ctaSecondary": "View My Work",
     "scrollHint": "Scroll to explore"
@@ -22,28 +22,28 @@
     "backend": {
       "title": "Backend Architecture",
       "items": [
-        "Go microservices",
-        "PostgreSQL optimization",
-        "AWS infrastructure",
-        "System design & patterns"
+        "Go microservices & APIs",
+        "Payment gateway integration",
+        "PostgreSQL & database optimization",
+        "AWS / GCP infrastructure"
       ]
     },
     "fullstack": {
       "title": "Full-Stack Solutions",
       "items": [
         "Complete platform development",
-        "Frontend + Backend integration",
-        "Real-time systems",
+        "Angular + Go integration",
+        "Real-time systems & WebSockets",
         "Multi-tenant SaaS"
       ]
     },
     "digital": {
       "title": "Digital Transformation",
       "items": [
-        "Technical leadership",
+        "Technical leadership & mentoring",
         "Code quality & best practices",
         "Performance optimization",
-        "Team mentoring"
+        "CI/CD & DevOps pipelines"
       ]
     }
   },
@@ -52,9 +52,9 @@
     "title": "Featured Projects",
     "viewCase": "View Case Study",
     "comingSoon": "Coming Soon",
-    "krapus": "Multi-tenant SaaS platform built with 8 microservices architecture. Handles isolated data per tenant, event-driven communication, and horizontal scaling.",
-    "taxitexi": "Real-time ride-hailing platform with live location tracking, payment processing, and dynamic pricing. Deployed on AWS with auto-scaling infrastructure.",
-    "third": "Next project under development. Complex backend architecture with high availability and distributed systems patterns."
+    "innovabox": "Payment gateway platform processing high-volume financial transactions. Built with Go, Gin, GORM, and PostgreSQL on AWS. Focused on reliability, security, and compliance.",
+    "texi": "Ride-sharing platform with real-time location tracking, driver-passenger matching, and dynamic pricing. Built with Go and Python on GCP with WebSocket-based live updates.",
+    "bairesDev": "Large-scale payment microservices platform. Distributed architecture across AWS ECS with observability via DataDog, zero-downtime deployments, and end-to-end testing."
   },
   "techStack": {
     "sectionLabel": "Languages & Tools",
@@ -71,7 +71,7 @@
     "title": "Why Choose Micho Dev?",
     "experienced": {
       "title": "Experienced",
-      "description": "Senior backend architect with 5+ years specializing in microservices and scalable systems."
+      "description": "10+ years in software development, 6 years specializing in Go—from payment gateways to distributed microservices at scale."
     },
     "results": {
       "title": "Results-Driven",
@@ -95,7 +95,7 @@
     "ctaLeadership": "Contact Me",
     "consultation": {
       "title": "Consultation",
-      "price": "From $80/hr",
+      "price": "From $15/hr",
       "items": [
         "Technical architecture reviews",
         "System design sessions",
@@ -105,7 +105,7 @@
     },
     "development": {
       "title": "Development",
-      "price": "From $8,000",
+      "price": "From $1,500",
       "items": [
         "Full project development",
         "Backend + API design",
